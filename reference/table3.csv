@@ -1,0 +1,10 @@
+sampler,family,uni_cp_ece_mean,uni_cp_ece_sd
+uniform,power,0.29,0.03
+uniform,exponential,2.73,0.12
+uniform,logarithmic,2.04,0.07
+multinomial,power,6.99,0.24
+multinomial,exponential,17.23,0.20
+multinomial,logarithmic,5.95,0.22
+top-1,power,11.02,0.30
+top-1,exponential,18.40,0.37
+top-1,logarithmic,10.41,0.26

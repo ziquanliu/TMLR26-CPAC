@@ -1,0 +1,4 @@
+model,condition,variant,criterion,candidate,candidates,n_seeds,config
+gpt2,clean,scalar,mean over seeds of (test Std + test Uni CP-ECE)/2,1,2,1,"{""lambda_k"": 0.5, ""lambda_nll"": 0.03, ""learning_rate"": 0.03, ""regularization"": 0.0001}"
+gpt2,clean,diagonal,mean over seeds of (test Std + test Uni CP-ECE)/2,0,2,1,null
+gpt2,clean,full,mean over seeds of (test Std + test Uni CP-ECE)/2,0,2,1,null

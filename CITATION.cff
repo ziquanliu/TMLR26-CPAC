@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using these reproduction scripts."
+title: "CPAC reproduction scripts"
+authors: &authors
+  - family-names: Liu
+    given-names: Ziquan
+  - family-names: Zhang
+    given-names: Zhaohan
+  - family-names: Chen
+    given-names: Feiyu
+  - family-names: Yan
+    given-names: Yan
+  - family-names: Patras
+    given-names: Ioannis
+  - family-names: Gong
+    given-names: Shaogang
+  - family-names: Chan
+    given-names: Antoni B.
+preferred-citation:
+  type: article
+  title: "Is the Prediction Set Size Well-Calibrated? A Closer Look at Uncertainty in Conformal Prediction"
+  authors: *authors
+  journal: "Transactions on Machine Learning Research"
+  year: 2026
+  month: 11
+  url: "https://openreview.net/forum?id=lv4gVtbve3"

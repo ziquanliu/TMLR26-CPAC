@@ -1,0 +1,2 @@
+model,condition,variant,criterion,candidate,candidates,n_seeds,config
+gpt2,clean,scalar,mean over seeds of (test Std + test Uni CP-ECE)/2,469,481,5,"{""lambda_k"": 0.9, ""lambda_nll"": 0.03, ""learning_rate"": 0.1, ""regularization"": 1e-05}"

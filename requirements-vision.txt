@@ -1,0 +1,3 @@
+-r requirements-fit.txt
+torchvision==0.21.0
+transformers==4.49.0
